@@ -17,4 +17,4 @@
 ### 额外的快捷宣告（extra_status_announcements）
 - 新增 [快捷宣告](https://steamcommunity.com/sharedfiles/filedetails/?id=343753877, "Status Announcements") 对船的支持
 - #### 充能预测宣告文字（charge_predictor_string）
-	- 转换 [WX-78 Charge Predictor](https://steamcommunity.com/sharedfiles/filedetails/?id=1684100178) 的 [快捷宣告](https://steamcommunity.com/sharedfiles/filedetails/?id=343753877, "Status Announcements") 数值单位从`秒`到`分`
+- 转换 [WX-78 Charge Predictor](https://steamcommunity.com/sharedfiles/filedetails/?id=1684100178) 的 [快捷宣告](https://steamcommunity.com/sharedfiles/filedetails/?id=343753877, "Status Announcements") 数值单位从`秒`到`分`
